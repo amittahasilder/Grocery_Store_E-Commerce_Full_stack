@@ -47,3 +47,13 @@ body {
   background: #fff !important;
   border-radius: 100% !important;
 }
+
+.MuiTabs-list button {
+  font-weight: 600 !important;
+  text-transform: capitalize !important;
+}
+
+.MuiTabs-list .Mui-selected {
+  /* color: #000 !important; */
+  @apply !text-primary
+}
